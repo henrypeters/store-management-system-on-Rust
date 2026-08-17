@@ -1,0 +1,51 @@
+{
+  "1b68d975-a676-46d5-9b55-b5d3b130c070": {
+    "id": "1b68d975-a676-46d5-9b55-b5d3b130c070",
+    "name": "Stop_and_Shop",
+    "admin": {
+      "id": "5d08dc36-21e9-4cce-867f-e60bf982c73f",
+      "name": "Kelvin James",
+      "role": "Admin"
+    },
+    "warehouse": {
+      "products": [
+        {
+          "id": "32a30a06-7942-4241-bc7d-d557d7de0f33",
+          "name": "Pasta",
+          "price": 200,
+          "quantity": 0,
+          "available": true
+        }
+      ]
+    },
+    "workers": [],
+    "application": [
+      {
+        "Data": {
+          "id": "14644f1d-c2be-4bb6-8023-fe331c11bc0e",
+          "name": "Henry"
+        }
+      },
+      {
+        "Data": {
+          "id": "af7572dd-d8e3-4d05-864e-2f8f75d15041",
+          "name": "Jason"
+        }
+      }
+    ]
+  },
+  "c970ee2d-ad0b-408c-8a32-a9482b6c1936": {
+    "id": "c970ee2d-ad0b-408c-8a32-a9482b6c1936",
+    "name": "INclusive\u001b[1;5D",
+    "admin": {
+      "id": "e6f0109d-2013-4b4d-9e08-164e2ae668a3",
+      "name": "Martin Johnson",
+      "role": "Admin"
+    },
+    "warehouse": {
+      "products": []
+    },
+    "workers": [],
+    "application": []
+  }
+}
